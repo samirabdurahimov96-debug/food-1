@@ -45,10 +45,10 @@
 - [x] 6.5. Собрать главную страницу `src/app/page.tsx` и сделать коммит Шага 6 (`feat(storefront): implement combo hero carousel, menu catalog, dish customizer, and sticky cart`).
 
 ## Шаг 7. Страница «AI-Конструктор», Киоск, чекаут, трекер заказа и табло очереди
-- [ ] 7.1. Реализовать пошаговую страницу `/ai-builder` (`AiBuilderWizard`) с 1-клик добавлением собранного Gemini комбо в корзину.
-- [ ] 7.2. Реализовать сенсорный режим киоска `/kiosk` (`KioskTerminal`) с крупными тач-карточками, быстрым апселлом и выдачей талона электронной очереди.
-- [ ] 7.3. Реализовать страницу чекаута `/checkout`, живой трекер заказа `/orders/[id]` и публичное табло очереди `/queue`.
-- [ ] 7.4. Коммит Шага 7 (`feat(flows): build Gemini AI-Builder wizard, touch Kiosk mode, checkout, live order tracker, and queue display`).
+- [x] 7.1. Реализовать пошаговую страницу `/ai-builder` (`AiBuilderWizard`) с 1-клик добавлением собранного Gemini комбо в корзину.
+- [x] 7.2. Реализовать сенсорный режим киоска `/kiosk` (`KioskTerminal`) с крупными тач-карточками, быстрым апселлом и выдачей талона электронной очереди.
+- [x] 7.3. Реализовать страницу чекаута `/checkout`, живой трекер заказа `/orders/[id]` и публичное табло очереди `/queue`.
+- [x] 7.4. Коммит Шага 7 (`feat(flows): build Gemini AI-Builder wizard, touch Kiosk mode, checkout, live order tracker, and queue display`).
 
 ## Шаг 8. Авторизация, Личный кабинет (`/profile`), Админ-панель (`/admin`) и KDS (`/kds`)
 - [ ] 8.1. Создать страницы `/login` и `/register` с валидацией и быстрым демо-входом (Клиент / Админ).
