@@ -1,0 +1,200 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  CLIENT
+  ADMIN
+}
+
+enum ModifierType {
+  SINGLE
+  MULTIPLE
+}
+
+enum DiscountType {
+  PERCENT
+  FIXED
+}
+
+enum FulfillmentType {
+  DELIVERY
+  PICKUP
+  DINE_IN
+}
+
+enum OrderStatus {
+  RECEIVED
+  PREPARING
+  READY
+  ON_THE_WAY
+  COMPLETED
+  CANCELLED
+}
+
+enum OrderSource {
+  WEB
+  KIOSK
+  AI_BUILDER
+}
+
+model User {
+  id           String       @id @default(cuid())
+  email        String       @unique
+  name         String
+  phone        String?
+  passwordHash String
+  role         Role         @default(CLIENT)
+  bonusPoints  Int          @default(0)
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+  orders       Order[]
+  favorites    Favorite[]
+  aiLogs       AiComboLog[]
+}
+
+model Category {
+  id          String     @id @default(cuid())
+  slug        String     @unique
+  name        String
+  description String?
+  sortOrder   Int        @default(0)
+  items       MenuItem[]
+}
+
+model MenuItem {
+  id             String          @id @default(cuid())
+  slug           String          @unique
+  name           String
+  description    String
+  price          Int
+  oldPrice       Int?
+  weightGrams    Int
+  calories       Int
+  protein        Int
+  fat            Int
+  carbs          Int
+  imageUrl       String
+  badges         String[]        @default([])
+  allergens      String[]        @default([])
+  isAvailable    Boolean         @default(true)
+  isCombo        Boolean         @default(false)
+  isUpsell       Boolean         @default(false)
+  sortOrder      Int             @default(0)
+  categoryId     String
+  category       Category        @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  modifierGroups ModifierGroup[]
+  favorites      Favorite[]
+  orderItems     OrderItem[]
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+}
+
+model ModifierGroup {
+  id         String           @id @default(cuid())
+  name       String
+  type       ModifierType     @default(SINGLE)
+  required   Boolean          @default(false)
+  maxSelect  Int?
+  menuItemId String
+  menuItem   MenuItem         @relation(fields: [menuItemId], references: [id], onDelete: Cascade)
+  options    ModifierOption[]
+}
+
+model ModifierOption {
+  id            String        @id @default(cuid())
+  name          String
+  priceDelta    Int           @default(0)
+  caloriesDelta Int           @default(0)
+  isDefault     Boolean       @default(false)
+  groupId       String
+  group         ModifierGroup @relation(fields: [groupId], references: [id], onDelete: Cascade)
+}
+
+model PromoCode {
+  id             String       @id @default(cuid())
+  code           String       @unique
+  description    String
+  discountType   DiscountType
+  value          Int
+  minOrderAmount Int          @default(0)
+  freeDelivery   Boolean      @default(false)
+  isActive       Boolean      @default(true)
+  createdAt      DateTime     @default(now())
+}
+
+model Order {
+  id              String          @id @default(cuid())
+  orderNumber     String          @unique
+  queueCode       String
+  source          OrderSource     @default(WEB)
+  fulfillment     FulfillmentType @default(DELIVERY)
+  status          OrderStatus     @default(RECEIVED)
+  customerName    String
+  customerPhone   String
+  deliveryAddress String?
+  comment         String?
+  subtotal        Int
+  discountAmount  Int             @default(0)
+  deliveryFee     Int             @default(0)
+  bonusUsed       Int             @default(0)
+  bonusEarned     Int             @default(0)
+  total           Int
+  promoCode       String?
+  userId          String?
+  user            User?           @relation(fields: [userId], references: [id], onDelete: SetNull)
+  items           OrderItem[]
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+}
+
+model OrderItem {
+  id            String    @id @default(cuid())
+  orderId       String
+  order         Order     @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  menuItemId    String?
+  menuItem      MenuItem? @relation(fields: [menuItemId], references: [id], onDelete: SetNull)
+  nameSnapshot  String
+  imageSnapshot String
+  unitPrice     Int
+  quantity      Int
+  totalPrice    Int
+  modifiersJson Json
+}
+
+model Favorite {
+  id         String   @id @default(cuid())
+  userId     String
+  menuItemId String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  menuItem   MenuItem @relation(fields: [menuItemId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+
+  @@unique([userId, menuItemId])
+}
+
+model QueueCounter {
+  id            String   @id @default("daily")
+  prefix        String   @default("A")
+  currentNumber Int      @default(100)
+  updatedAt     DateTime @updatedAt
+}
+
+model AiComboLog {
+  id             String   @id @default(cuid())
+  userId         String?
+  user           User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  mood           String
+  targetCalories Int
+  budget         Int
+  allergens      String[] @default([])
+  prompt         String
+  resultJson     Json
+  modelUsed      String
+  createdAt      DateTime @default(now())
+}

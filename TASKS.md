@@ -10,12 +10,12 @@
 - [x] 1.5. Коммит Шага 1 (`feat: initialize project documentation (PRD, SPEC, TASKS) and Next.js workspace`).
 
 ## Шаг 2. PostgreSQL (Prisma), локальный PGlite сервер и сиды
-- [ ] 2.1. Описать схему `prisma/schema.prisma` (`User`, `Category`, `MenuItem`, `ModifierGroup`, `ModifierOption`, `PromoCode`, `Order`, `OrderItem`, `Favorite`, `QueueCounter`, `AiComboLog`).
-- [ ] 2.2. Создать скрипт `scripts/pg-local.mjs` на базе `@electric-sql/pglite` + `@electric-sql/pglite-socket` (порт 5433) и запустить его в фоне.
-- [ ] 2.3. Создать синглтон `src/lib/prisma.ts`.
-- [ ] 2.4. Написать идемпотентный `prisma/seed.ts` (демо-клиент и админ, 6 категорий, 15 блюд с КБЖУ, аллергенами и модификаторами, 3 промокода, счётчик очереди и тестовые заказы).
-- [ ] 2.5. Выполнить `prisma generate`, `prisma db push` и прогнать `prisma/seed.ts` (проверить идемпотентность).
-- [ ] 2.6. Коммит Шага 2 (`feat(db): configure PostgreSQL Prisma schema, local PGlite server, and rich seed data`).
+- [x] 2.1. Описать схему `prisma/schema.prisma` (`User`, `Category`, `MenuItem`, `ModifierGroup`, `ModifierOption`, `PromoCode`, `Order`, `OrderItem`, `Favorite`, `QueueCounter`, `AiComboLog`).
+- [x] 2.2. Создать скрипт `scripts/pg-local.mjs` на базе `@electric-sql/pglite` + `@electric-sql/pglite-socket` (порт 5433) и запустить его в фоне.
+- [x] 2.3. Создать синглтон `src/lib/prisma.ts`.
+- [x] 2.4. Написать идемпотентный `prisma/seed.ts` (демо-клиент и админ, 6 категорий, 14 блюд с КБЖУ, аллергенами и модификаторами, 3 промокода, счётчик очереди и тестовые заказы).
+- [x] 2.5. Выполнить `prisma generate`, `prisma db push` и прогнать `prisma/seed.ts` (проверить идемпотентность).
+- [x] 2.6. Коммит Шага 2 (`feat(db): configure PostgreSQL Prisma schema, local PGlite server, and rich seed data`).
 
 ## Шаг 3. Авторизация (JWT + RBAC) и серверные API Route Handlers
 - [ ] 3.1. Реализовать `src/lib/auth.ts` (`bcryptjs`, `jose` HS256 JWT cookie `ember_session`, `getCurrentUser`, `requireAuth`, `requireAdmin`).
@@ -32,7 +32,7 @@
 - [ ] 4.4. Коммит Шага 4 (`feat(ai): integrate Gemini 3.1 Flash-Lite personal combo builder API`).
 
 ## Шаг 5. Студийные фото блюд и дизайн-система Dark Luxury
-- [ ] 5.1. Сгенерировать 15 локальных студийных фотографий блюд в `public/images/dishes/` в едином Dark Luxury стиле.
+- [ ] 5.1. Подготовить 14 локальных студийных фотографий блюд в `public/images/dishes/` в едином Dark Luxury стиле.
 - [ ] 5.2. Настроить `src/app/layout.tsx` (Montserrat + Plus Jakarta Sans с кириллицей, anti-FOUC theme script) и `src/app/globals.css` (токены Dark/Light Luxury, `#FFB703` + `#141414`, микроанимации, скругления 16–24px).
 - [ ] 5.3. Реализовать провайдеры `ThemeProvider`, `AuthProvider`, `CartProvider` и компоненты `Navbar`, `Footer`.
 - [ ] 5.4. Коммит Шага 5 (`feat(ui): generate Dark Luxury food photography assets and build design system foundation`).
