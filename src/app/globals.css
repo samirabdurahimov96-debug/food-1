@@ -1,0 +1,122 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #f8f7f4;
+  --bg-card: #ffffff;
+  --bg-elevated: #f0eee8;
+  --bg-header: rgba(248, 247, 244, 0.88);
+  --text-primary: #141414;
+  --text-muted: #52525b;
+  --border-subtle: #e4e2dc;
+  --accent: #ffb703;
+  --accent-hover: #f59e0b;
+  --accent-ink: #141414;
+  --ember: #ff5a1f;
+  --glow-ember: rgba(255, 183, 3, 0.14);
+}
+
+.dark {
+  --bg-canvas: #0c0c0e;
+  --bg-card: #141417;
+  --bg-elevated: #1c1c22;
+  --bg-header: rgba(12, 12, 14, 0.86);
+  --text-primary: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --border-subtle: #272730;
+  --accent: #ffb703;
+  --accent-hover: #fca311;
+  --accent-ink: #141414;
+  --ember: #ff5a1f;
+  --glow-ember: rgba(255, 183, 3, 0.12);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    transition: background-color 220ms ease, color 220ms ease;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-montserrat), system-ui, -apple-system, sans-serif;
+  }
+}
+
+.surface-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 20px;
+}
+
+.surface-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+}
+
+.card-lift {
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease;
+}
+
+.card-lift:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 183, 3, 0.55);
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.45),
+    0 0 24px -10px var(--glow-ember);
+}
+
+.ember-backdrop {
+  background-image: radial-gradient(
+      60% 45% at 15% 0%,
+      rgba(255, 183, 3, 0.11),
+      transparent 70%
+    ),
+    radial-gradient(
+      50% 40% at 90% 10%,
+      rgba(255, 90, 31, 0.08),
+      transparent 70%
+    );
+}
+
+@keyframes badgePop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.22);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-badge-pop {
+  animation: badgePop 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes pulseEmber {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 183, 3, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(255, 183, 3, 0);
+  }
+}
+
+.animate-pulse-ember {
+  animation: pulseEmber 2.4s infinite;
+}

@@ -32,10 +32,10 @@
 - [x] 4.4. Коммит Шага 4 (`feat(ai): integrate Gemini 3.1 Flash-Lite personal combo builder API`).
 
 ## Шаг 5. Студийные фото блюд и дизайн-система Dark Luxury
-- [ ] 5.1. Подготовить 14 локальных студийных фотографий блюд в `public/images/dishes/` в едином Dark Luxury стиле.
-- [ ] 5.2. Настроить `src/app/layout.tsx` (Montserrat + Plus Jakarta Sans с кириллицей, anti-FOUC theme script) и `src/app/globals.css` (токены Dark/Light Luxury, `#FFB703` + `#141414`, микроанимации, скругления 16–24px).
-- [ ] 5.3. Реализовать провайдеры `ThemeProvider`, `AuthProvider`, `CartProvider` и компоненты `Navbar`, `Footer`.
-- [ ] 5.4. Коммит Шага 5 (`feat(ui): generate Dark Luxury food photography assets and build design system foundation`).
+- [x] 5.1. Подготовить 14 локальных студийных фотографий блюд в `public/images/dishes/` в едином Dark Luxury стиле.
+- [x] 5.2. Настроить `src/app/layout.tsx` (Montserrat + Plus Jakarta Sans с кириллицей, anti-FOUC theme script) и `src/app/globals.css` (токены Dark/Light Luxury, `#FFB703` + `#141414`, микроанимации, скругления 16–24px).
+- [x] 5.3. Реализовать провайдеры `ThemeProvider`, `AuthProvider`, `CartProvider` и компоненты `Navbar`, `Footer`.
+- [x] 5.4. Коммит Шага 5 (`feat(ui): generate Dark Luxury food photography assets and build design system foundation`).
 
 ## Шаг 6. Главная витрина (`/`), карусель комбо, кастомизатор и закреплённая корзина
 - [ ] 6.1. Создать интерактивную карусель комбо-наборов `ComboHeroCarousel` с мгновенным добавлением в корзину.
