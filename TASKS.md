@@ -26,10 +26,10 @@
 - [x] 3.6. Проверить `typecheck` и сделать коммит Шага 3 (`feat(api): add JWT auth, RBAC, orders with queue numbers, profile, admin and KDS endpoints`).
 
 ## Шаг 4. Интеграция Gemini 3.1 Flash-Lite и AI-Конструктор API
-- [ ] 4.1. Реализовать `src/lib/gemini.ts` с моделью `gemini-3.1-flash-lite`, строгим JSON `responseSchema`, фильтрацией стоп-листа и аллергенов, серверным расчётом цены (-10%) и КБЖУ.
-- [ ] 4.2. Реализовать `POST /api/ai/builder` с сохранением логов генерации в `AiComboLog`.
-- [ ] 4.3. Выполнить live smoke-проверку вызова `gemini-3.1-flash-lite` для сборки персонального комбо.
-- [ ] 4.4. Коммит Шага 4 (`feat(ai): integrate Gemini 3.1 Flash-Lite personal combo builder API`).
+- [x] 4.1. Реализовать `src/lib/gemini.ts` с моделью `gemini-3.1-flash-lite`, строгим JSON `responseSchema`, фильтрацией стоп-листа и аллергенов, серверным расчётом цены (-10%) и КБЖУ.
+- [x] 4.2. Реализовать `POST /api/ai/builder` с сохранением логов генерации в `AiComboLog`.
+- [x] 4.3. Выполнить live smoke-проверку вызова `gemini-3.1-flash-lite` для сборки персонального комбо.
+- [x] 4.4. Коммит Шага 4 (`feat(ai): integrate Gemini 3.1 Flash-Lite personal combo builder API`).
 
 ## Шаг 5. Студийные фото блюд и дизайн-система Dark Luxury
 - [ ] 5.1. Подготовить 14 локальных студийных фотографий блюд в `public/images/dishes/` в едином Dark Luxury стиле.
