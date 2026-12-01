@@ -18,12 +18,12 @@
 - [x] 2.6. Коммит Шага 2 (`feat(db): configure PostgreSQL Prisma schema, local PGlite server, and rich seed data`).
 
 ## Шаг 3. Авторизация (JWT + RBAC) и серверные API Route Handlers
-- [ ] 3.1. Реализовать `src/lib/auth.ts` (`bcryptjs`, `jose` HS256 JWT cookie `ember_session`, `getCurrentUser`, `requireAuth`, `requireAdmin`).
-- [ ] 3.2. Создать общие типы и схемы валидации `src/types/domain.ts`, `src/lib/validation.ts`, `src/lib/pricing.ts`.
-- [ ] 3.3. Реализовать API авторизации (`/api/auth/register`, `/api/auth/login`, `/api/auth/logout`, `/api/auth/me`).
-- [ ] 3.4. Реализовать публичные и клиентские API (`/api/menu`, `/api/promos/validate`, `/api/orders`, `/api/orders/[id]`, `/api/queue`, `/api/favorites`, `/api/favorites/toggle`, `/api/profile`).
-- [ ] 3.5. Реализовать админские и кухонные API (`/api/admin/menu`, `/api/admin/menu/[id]`, `/api/kds/orders`, `/api/kds/orders/[id]`).
-- [ ] 3.6. Проверить `typecheck` и сделать коммит Шага 3 (`feat(api): add JWT auth, RBAC, orders with queue numbers, profile, admin and KDS endpoints`).
+- [x] 3.1. Реализовать `src/lib/auth.ts` (`bcryptjs`, `jose` HS256 JWT cookie `ember_session`, `getCurrentUser`, `requireAuth`, `requireAdmin`).
+- [x] 3.2. Создать общие типы и схемы валидации `src/types/domain.ts`, `src/lib/validation.ts`, `src/lib/pricing.ts`.
+- [x] 3.3. Реализовать API авторизации (`/api/auth/register`, `/api/auth/login`, `/api/auth/logout`, `/api/auth/me`).
+- [x] 3.4. Реализовать публичные и клиентские API (`/api/menu`, `/api/promos/validate`, `/api/orders`, `/api/orders/[id]`, `/api/queue`, `/api/favorites`, `/api/favorites/toggle`, `/api/profile`).
+- [x] 3.5. Реализовать админские и кухонные API (`/api/admin/menu`, `/api/admin/menu/[id]`, `/api/kds/orders`, `/api/kds/orders/[id]`).
+- [x] 3.6. Проверить `typecheck` и сделать коммит Шага 3 (`feat(api): add JWT auth, RBAC, orders with queue numbers, profile, admin and KDS endpoints`).
 
 ## Шаг 4. Интеграция Gemini 3.1 Flash-Lite и AI-Конструктор API
 - [ ] 4.1. Реализовать `src/lib/gemini.ts` с моделью `gemini-3.1-flash-lite`, строгим JSON `responseSchema`, фильтрацией стоп-листа и аллергенов, серверным расчётом цены (-10%) и КБЖУ.
