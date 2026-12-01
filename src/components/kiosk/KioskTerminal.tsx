@@ -321,7 +321,7 @@ export function KioskTerminal({
                     className="flex w-full items-center justify-between gap-2 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-2.5 text-left transition hover:border-[#FFB703]"
                   >
                     <div className="flex items-center gap-2.5">
-                      <div className="relative h-10 w-10 overflow-hidden rounded-xl">
+                      <div className="relative h-10 w-10 overflow-hidden rounded-xl bg-[#F8F8F6]">
                         <Image
                           src={u.imageUrl}
                           alt={u.name}

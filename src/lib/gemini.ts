@@ -1,6 +1,7 @@
 import "server-only";
 import { GoogleGenAI, Type } from "@google/genai";
 import { z } from "zod";
+import { versionedImageUrl } from "@/lib/serializers";
 import type {
   AiBuilderItemDTO,
   AiComboResultDTO,
@@ -230,7 +231,7 @@ function buildResolvedItem(
     menuItemId: menuItem.id,
     slug: menuItem.slug,
     name: menuItem.name,
-    imageUrl: menuItem.imageUrl,
+    imageUrl: versionedImageUrl(menuItem.imageUrl),
     categoryName: menuItem.category.name,
     quantity,
     basePrice: menuItem.price,

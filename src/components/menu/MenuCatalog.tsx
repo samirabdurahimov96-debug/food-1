@@ -298,7 +298,7 @@ export function MenuCatalog({
                     onClick={() => onCustomize(item)}
                     className="flex min-w-[200px] flex-1 cursor-pointer items-center gap-3"
                   >
-                    <div className="relative h-12 w-14 shrink-0 overflow-hidden rounded-xl border border-white/15">
+                    <div className="relative h-12 w-14 shrink-0 overflow-hidden rounded-xl border border-white/15 bg-[#F8F8F6]">
                       <Image
                         src={item.imageUrl}
                         alt={item.name}

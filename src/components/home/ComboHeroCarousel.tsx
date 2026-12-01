@@ -122,7 +122,7 @@ export function ComboHeroCarousel({ combos }: { combos: MenuItemDTO[] }) {
         </div>
 
         <div className="relative">
-          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border-2 border-[#FFD000]/40 bg-zinc-900">
+          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border-2 border-[#FFD000]/40 bg-[#F8F8F6]">
             <Image
               src={active.imageUrl}
               alt={active.name}
@@ -131,7 +131,7 @@ export function ComboHeroCarousel({ combos }: { combos: MenuItemDTO[] }) {
               sizes="(max-width: 1024px) 100vw, 45vw"
               className="object-cover transition-transform duration-500"
             />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent" />
           </div>
 
           {combos.length > 1 && (

@@ -143,7 +143,7 @@ export function DishCustomizeModal({ item, onClose }: DishCustomizeModalProps) {
         </button>
 
         <div className="overflow-y-auto">
-          <div className="relative aspect-[16/9] w-full bg-zinc-900">
+          <div className="relative aspect-[16/9] w-full bg-[#F8F8F6]">
             <Image
               src={item.imageUrl}
               alt={item.name}
@@ -151,7 +151,7 @@ export function DishCustomizeModal({ item, onClose }: DishCustomizeModalProps) {
               sizes="(max-width: 768px) 100vw, 672px"
               className="object-cover"
             />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
             <div className="absolute bottom-4 left-5 right-5 flex flex-wrap items-end justify-between gap-2">
               <div className="flex flex-wrap gap-1.5">
                 {item.badges.map((badge) => {

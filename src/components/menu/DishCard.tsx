@@ -92,7 +92,7 @@ export function DishCard({
     >
       <div
         onClick={() => onCustomize(item)}
-        className="group relative aspect-[4/3] w-full cursor-pointer overflow-hidden bg-zinc-950"
+        className="group relative aspect-[4/3] w-full cursor-pointer overflow-hidden bg-[#F8F8F6]"
       >
         <Image
           src={item.imageUrl}
@@ -102,7 +102,7 @@ export function DishCard({
           sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-black/25" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
         <div className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#DC2626] via-[#FFD000] to-[#DC2626]" />
 
         <div className="absolute left-3 top-3 flex flex-wrap gap-1.5">

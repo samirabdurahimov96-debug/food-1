@@ -24,6 +24,15 @@ export type OrderWithItems = Order & {
   items: OrderItem[];
 };
 
+export const DISH_IMAGE_VERSION = "uzum-v2";
+
+export function versionedImageUrl(url: string): string {
+  if (url.startsWith("/images/dishes/") && !url.includes("?v=")) {
+    return `${url}?v=${DISH_IMAGE_VERSION}`;
+  }
+  return url;
+}
+
 export function serializeCategory(cat: Category): CategoryDTO {
   return {
     id: cat.id,
@@ -47,7 +56,7 @@ export function serializeMenuItem(item: MenuItemWithRelations): MenuItemDTO {
     protein: item.protein,
     fat: item.fat,
     carbs: item.carbs,
-    imageUrl: item.imageUrl,
+    imageUrl: versionedImageUrl(item.imageUrl),
     badges: item.badges,
     allergens: item.allergens,
     isAvailable: item.isAvailable,
@@ -98,7 +107,7 @@ export function serializeOrder(order: OrderWithItems): OrderDTO {
       id: item.id,
       menuItemId: item.menuItemId,
       nameSnapshot: item.nameSnapshot,
-      imageSnapshot: item.imageSnapshot,
+      imageSnapshot: versionedImageUrl(item.imageSnapshot),
       unitPrice: item.unitPrice,
       quantity: item.quantity,
       totalPrice: item.totalPrice,
