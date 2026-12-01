@@ -64,6 +64,6 @@
 - [x] 9.4. Коммит Шага 9 (`test(e2e): add comprehensive Playwright E2E suite and verify lint, typecheck, and production build`).
 
 ## Шаг 10. Публикация в GitHub (GitHub CLI) и деплой на Vercel (Vercel CLI)
-- [ ] 10.1. Проверить наличие и авторизацию `gh` и `vercel`, а также наличие облачной PostgreSQL БД для Vercel.
-- [ ] 10.2. Создать репозиторий на GitHub через `gh` CLI и запушить код.
-- [ ] 10.3. Настроить переменные окружения и выполнить production-деплой через `vercel` CLI.
+- [x] 10.1. Проверить наличие и авторизацию `gh` и `vercel`, а также подготовить облачную PostgreSQL БД (Neon Postgres) для Vercel.
+- [ ] 10.2. Создать репозиторий на GitHub через `gh` CLI и запушить код (ожидает установки и авторизации `gh`).
+- [x] 10.3. Настроить переменные окружения и выполнить production-деплой через `vercel` CLI (`https://ember-yard-tau.vercel.app`).
