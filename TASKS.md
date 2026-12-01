@@ -51,11 +51,11 @@
 - [x] 7.4. Коммит Шага 7 (`feat(flows): build Gemini AI-Builder wizard, touch Kiosk mode, checkout, live order tracker, and queue display`).
 
 ## Шаг 8. Авторизация, Личный кабинет (`/profile`), Админ-панель (`/admin`) и KDS (`/kds`)
-- [ ] 8.1. Создать страницы `/login` и `/register` с валидацией и быстрым демо-входом (Клиент / Админ).
-- [ ] 8.2. Создать Личный кабинет `/profile` (бонусный баланс, история заказов с повтором в 1 клик, избранное).
-- [ ] 8.3. Создать кухонный экран KDS `/kds` с живым обновлением и сменой статусов заказов.
-- [ ] 8.4. Создать Админ-панель `/admin` (KPI-метрики, стоп-лист в 1 клик, CRUD блюд).
-- [ ] 8.5. Коммит Шага 8 (`feat(admin-profile): implement auth pages, client profile with bonuses/favorites, Admin panel, and KDS`).
+- [x] 8.1. Создать страницы `/login` и `/register` с валидацией и быстрым демо-входом (Клиент / Админ).
+- [x] 8.2. Создать Личный кабинет `/profile` (бонусный баланс, история заказов с повтором в 1 клик, избранное).
+- [x] 8.3. Создать кухонный экран KDS `/kds` с живым обновлением и сменой статусов заказов.
+- [x] 8.4. Создать Админ-панель `/admin` (KPI-метрики, стоп-лист в 1 клик, CRUD блюд).
+- [x] 8.5. Коммит Шага 8 (`feat(admin-profile): implement auth pages, client profile with bonuses/favorites, Admin panel, and KDS`).
 
 ## Шаг 9. Линтеры, сборка и сквозное Playwright E2E-тестирование
 - [ ] 9.1. Пройти `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd run build` без единой ошибки.
