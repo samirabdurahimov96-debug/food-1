@@ -86,9 +86,9 @@ const MENU_ITEMS: SeedMenuItem[] = [
     categorySlug: "combos",
     name: "Комбо «Огненный Пир»",
     description:
-      "Двойной горчичный смэш-бургер, шаурма с угля, трюфельный фри с пармезаном и копчёная кола со льдом. Максимум вкуса с выгодой 18%.",
-    price: 1290,
-    oldPrice: 1580,
+      "Двойной горчичный смэш-бургер, шаурма с угля, трюфельный фри с пармезаном и копчёная кола со льдом. Максимум вкуса с выгодой 20%.",
+    price: 89000,
+    oldPrice: 112000,
     weightGrams: 980,
     calories: 1480,
     protein: 64,
@@ -108,7 +108,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: true,
         options: [
           { name: "Фирменный горчично-дымный", priceDelta: 0, caloriesDelta: 0, isDefault: true },
-          { name: "Двойной чили-халапеньо", priceDelta: 40, caloriesDelta: 20 },
+          { name: "Двойной чили-халапеньо", priceDelta: 5000, caloriesDelta: 20 },
         ],
       },
       {
@@ -117,8 +117,8 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: false,
         maxSelect: 2,
         options: [
-          { name: "Экстра соус Золотая горчица", priceDelta: 65, caloriesDelta: 110 },
-          { name: "Хрустящий бекон к фри", priceDelta: 95, caloriesDelta: 140 },
+          { name: "Экстра соус Золотая горчица", priceDelta: 7000, caloriesDelta: 110 },
+          { name: "Хрустящий бекон к фри", priceDelta: 10000, caloriesDelta: 140 },
         ],
       },
     ],
@@ -129,8 +129,8 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Комбо «Король Шаурмы»",
     description:
       "Большая шаурма Эмбер на углях в хрустящем лаваше, порция картофеля фри и золотой медово-горчичный соус для макания.",
-    price: 790,
-    oldPrice: 940,
+    price: 65000,
+    oldPrice: 82000,
     weightGrams: 640,
     calories: 960,
     protein: 44,
@@ -150,7 +150,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: true,
         options: [
           { name: "Классический хрустящий", priceDelta: 0, caloriesDelta: 0, isDefault: true },
-          { name: "Сырный гриль-лаваш", priceDelta: 45, caloriesDelta: 65 },
+          { name: "Сырный гриль-лаваш", priceDelta: 5000, caloriesDelta: 65 },
         ],
       },
       {
@@ -159,8 +159,8 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: false,
         maxSelect: 3,
         options: [
-          { name: "Добавить сыр чеддер", priceDelta: 75, caloriesDelta: 110 },
-          { name: "Халапеньо", priceDelta: 45, caloriesDelta: 10 },
+          { name: "Добавить сыр чеддер", priceDelta: 7000, caloriesDelta: 110 },
+          { name: "Халапеньо", priceDelta: 4000, caloriesDelta: 10 },
           { name: "Без красного лука", priceDelta: 0, caloriesDelta: -10 },
         ],
       },
@@ -172,8 +172,8 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Комбо «Хот-Дог Дуэт»",
     description:
       "Два крафтовых хот-дога на бриоши: Берлин Гриль с дижонской горчицей и Чили-Чиз, плюс большая порция золотистого фри.",
-    price: 890,
-    oldPrice: 1070,
+    price: 54000,
+    oldPrice: 68000,
     weightGrams: 690,
     calories: 1120,
     protein: 42,
@@ -193,7 +193,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: true,
         options: [
           { name: "Морская соль и розмарин", priceDelta: 0, caloriesDelta: 0, isDefault: true },
-          { name: "Пармезан и трюфельное масло", priceDelta: 80, caloriesDelta: 90 },
+          { name: "Пармезан и трюфельное масло", priceDelta: 7000, caloriesDelta: 90 },
         ],
       },
     ],
@@ -204,7 +204,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Шаурма «Эмбер Гриль»",
     description:
       "Сочное филе бедра на живых углях, хрустящий айсберг, маринованный красный лук, томаты и фирменный горчично-чесночный соус в поджаренном лаваше.",
-    price: 440,
+    price: 25000,
     weightGrams: 390,
     calories: 620,
     protein: 34,
@@ -224,7 +224,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: true,
         options: [
           { name: "Стандарт (390 г)", priceDelta: 0, caloriesDelta: 0, isDefault: true },
-          { name: "XL Двойное мясо (510 г)", priceDelta: 150, caloriesDelta: 240 },
+          { name: "XL Двойное мясо (510 г)", priceDelta: 10000, caloriesDelta: 240 },
         ],
       },
       {
@@ -233,8 +233,8 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: false,
         maxSelect: 3,
         options: [
-          { name: "Сырный соус чеддер", priceDelta: 65, caloriesDelta: 120 },
-          { name: "Острый перчик халапеньо", priceDelta: 45, caloriesDelta: 10 },
+          { name: "Сырный соус чеддер", priceDelta: 5000, caloriesDelta: 120 },
+          { name: "Острый перчик халапеньо", priceDelta: 4000, caloriesDelta: 10 },
           { name: "Без лука", priceDelta: 0, caloriesDelta: -10 },
         ],
       },
@@ -246,7 +246,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Шаурма «Фалафель Веган»",
     description:
       "Хрустящие нутовые шарики с кинзой, свежий авокадо, печёный болгарский перец, краснокочанная капуста и шелковистый соус тахини в цельнозерновом лаваше.",
-    price: 420,
+    price: 28000,
     weightGrams: 370,
     calories: 510,
     protein: 19,
@@ -261,12 +261,12 @@ const MENU_ITEMS: SeedMenuItem[] = [
     sortOrder: 5,
     modifierGroups: [
       {
-        name: "Основа",
+        name: "Основа и размер",
         type: ModifierType.SINGLE,
         required: true,
         options: [
-          { name: "Цельнозерновой лаваш", priceDelta: 0, caloriesDelta: 0, isDefault: true },
-          { name: "Подача боулом без лаваша", priceDelta: 20, caloriesDelta: -140 },
+          { name: "Стандарт в лаваше", priceDelta: 0, caloriesDelta: 0, isDefault: true },
+          { name: "Большой XL лаваш", priceDelta: 10000, caloriesDelta: 180 },
         ],
       },
       {
@@ -275,8 +275,8 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: false,
         maxSelect: 2,
         options: [
-          { name: "Двойной авокадо", priceDelta: 90, caloriesDelta: 120 },
-          { name: "Двойной фалафель", priceDelta: 110, caloriesDelta: 190 },
+          { name: "Двойной авокадо", priceDelta: 8000, caloriesDelta: 120 },
+          { name: "Двойной фалафель", priceDelta: 10000, caloriesDelta: 190 },
         ],
       },
     ],
@@ -287,7 +287,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Горчичный Смэш Бургер",
     description:
       "Две котлеты из мраморной говядины с хрустящей корочкой, двойной выдержанный чеддер, карамелизованный лук, маринованные огурчики и глазурь Золотая горчица на бриоши.",
-    price: 560,
+    price: 22000,
     weightGrams: 320,
     calories: 740,
     protein: 42,
@@ -302,12 +302,12 @@ const MENU_ITEMS: SeedMenuItem[] = [
     sortOrder: 6,
     modifierGroups: [
       {
-        name: "Количество котлет",
+        name: "Размер бургера",
         type: ModifierType.SINGLE,
         required: true,
         options: [
-          { name: "Двойной смэш (стандарт)", priceDelta: 0, caloriesDelta: 0, isDefault: true },
-          { name: "Тройной мега-смэш", priceDelta: 180, caloriesDelta: 290 },
+          { name: "Стандарт (двойной смэш)", priceDelta: 0, caloriesDelta: 0, isDefault: true },
+          { name: "Большой (тройной мега-смэш)", priceDelta: 10000, caloriesDelta: 290 },
         ],
       },
       {
@@ -316,8 +316,8 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: false,
         maxSelect: 3,
         options: [
-          { name: "Хрустящий бекон", priceDelta: 95, caloriesDelta: 130 },
-          { name: "Дополнительный чеддер", priceDelta: 70, caloriesDelta: 105 },
+          { name: "Хрустящий бекон", priceDelta: 8000, caloriesDelta: 130 },
+          { name: "Дополнительный чеддер", priceDelta: 6000, caloriesDelta: 105 },
           { name: "Убрать маринованные огурцы", priceDelta: 0, caloriesDelta: -5 },
         ],
       },
@@ -329,7 +329,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Стейкхаус Смоук BBQ",
     description:
       "Толстая котлета на открытом огне, копчёный бекон, хрустящие луковые кольца, расплавленный чеддер и жгуче-дымный бурбон BBQ соус.",
-    price: 620,
+    price: 28000,
     weightGrams: 350,
     calories: 820,
     protein: 46,
@@ -344,12 +344,12 @@ const MENU_ITEMS: SeedMenuItem[] = [
     sortOrder: 7,
     modifierGroups: [
       {
-        name: "Прожарка котлеты",
+        name: "Размер порции",
         type: ModifierType.SINGLE,
         required: true,
         options: [
-          { name: "Medium (сочная розовая)", priceDelta: 0, caloriesDelta: 0, isDefault: true },
-          { name: "Well Done (полная прожарка)", priceDelta: 0, caloriesDelta: 0 },
+          { name: "Стандарт (Medium)", priceDelta: 0, caloriesDelta: 0, isDefault: true },
+          { name: "Большой (двойная котлета)", priceDelta: 10000, caloriesDelta: 270 },
         ],
       },
       {
@@ -358,8 +358,8 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: false,
         maxSelect: 2,
         options: [
-          { name: "Маринованный халапеньо", priceDelta: 45, caloriesDelta: 10 },
-          { name: "Двойной бекон", priceDelta: 95, caloriesDelta: 130 },
+          { name: "Маринованный халапеньо", priceDelta: 4000, caloriesDelta: 10 },
+          { name: "Двойной бекон", priceDelta: 8000, caloriesDelta: 130 },
         ],
       },
     ],
@@ -370,7 +370,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Трюфель Мелт Бургер",
     description:
       "Мраморная говядина, каскад из швейцарского сыра и чеддера, обжаренные лесные грибы и бархатный трюфельный айоли на бриоши с чёрным перцем.",
-    price: 640,
+    price: 32000,
     weightGrams: 335,
     calories: 790,
     protein: 41,
@@ -389,8 +389,8 @@ const MENU_ITEMS: SeedMenuItem[] = [
         type: ModifierType.SINGLE,
         required: true,
         options: [
-          { name: "Швейцарский + чеддер", priceDelta: 0, caloriesDelta: 0, isDefault: true },
-          { name: "Двойная сырная ванна", priceDelta: 110, caloriesDelta: 180 },
+          { name: "Стандарт (швейцарский + чеддер)", priceDelta: 0, caloriesDelta: 0, isDefault: true },
+          { name: "Большой (двойная сырная ванна)", priceDelta: 10000, caloriesDelta: 180 },
         ],
       },
     ],
@@ -401,7 +401,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Хот-Дог «Берлин Гриль»",
     description:
       "Копчёная братвурст-колбаска с углей в сливочной бриоши с хрустящим жареным луком, корнишонами и зигзагом дижонской горчицы.",
-    price: 380,
+    price: 13000,
     weightGrams: 240,
     calories: 520,
     protein: 21,
@@ -416,12 +416,12 @@ const MENU_ITEMS: SeedMenuItem[] = [
     sortOrder: 9,
     modifierGroups: [
       {
-        name: "Выбор соуса",
+        name: "Размер и колбаска",
         type: ModifierType.SINGLE,
         required: true,
         options: [
-          { name: "Золотая дижонская горчица", priceDelta: 0, caloriesDelta: 0, isDefault: true },
-          { name: "Трюфельный кетчуп + горчица", priceDelta: 35, caloriesDelta: 35 },
+          { name: "Стандарт (1 сосиска)", priceDelta: 0, caloriesDelta: 0, isDefault: true },
+          { name: "Большой (двойная сосиска)", priceDelta: 5000, caloriesDelta: 190 },
         ],
       },
       {
@@ -430,8 +430,8 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: false,
         maxSelect: 2,
         options: [
-          { name: "Кранч-лук экстра", priceDelta: 35, caloriesDelta: 65 },
-          { name: "Тёртый чеддер", priceDelta: 60, caloriesDelta: 95 },
+          { name: "Кранч-лук экстра", priceDelta: 4000, caloriesDelta: 65 },
+          { name: "Тёртый чеддер", priceDelta: 6000, caloriesDelta: 95 },
         ],
       },
     ],
@@ -442,7 +442,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Хот-Дог «Чили Чиз»",
     description:
       "Гриль-колбаска под пряным говяжьим соусом чили кон карне, горячим чеддером и свежими ломтиками зелёного халапеньо.",
-    price: 430,
+    price: 20000,
     weightGrams: 270,
     calories: 590,
     protein: 25,
@@ -457,12 +457,12 @@ const MENU_ITEMS: SeedMenuItem[] = [
     sortOrder: 10,
     modifierGroups: [
       {
-        name: "Уровень остроты",
+        name: "Размер и острота",
         type: ModifierType.SINGLE,
         required: true,
         options: [
-          { name: "Острый (с халапеньо)", priceDelta: 0, caloriesDelta: 0, isDefault: true },
-          { name: "Экстра-острый (чили + шрирача)", priceDelta: 35, caloriesDelta: 15 },
+          { name: "Стандарт (острый)", priceDelta: 0, caloriesDelta: 0, isDefault: true },
+          { name: "Большой (двойной чили)", priceDelta: 5000, caloriesDelta: 165 },
         ],
       },
     ],
@@ -473,7 +473,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Фри «Трюфель и Пармезан»",
     description:
       "Хрустящий золотистый картофель с кожурой, тёплое трюфельное масло, облако выдержанного пармезана и свежая петрушка.",
-    price: 290,
+    price: 15000,
     weightGrams: 210,
     calories: 440,
     protein: 9,
@@ -493,7 +493,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: true,
         options: [
           { name: "Стандарт (210 г)", priceDelta: 0, caloriesDelta: 0, isDefault: true },
-          { name: "Большая (310 г)", priceDelta: 90, caloriesDelta: 190 },
+          { name: "Большая (310 г)", priceDelta: 7000, caloriesDelta: 190 },
         ],
       },
     ],
@@ -504,7 +504,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Фри «Чеддер и Бекон»",
     description:
       "Двойная обжарка хрустящего картофеля под тягучим соусом чеддер, крошкой копчёного бекона и зелёным луком.",
-    price: 340,
+    price: 22000,
     weightGrams: 250,
     calories: 560,
     protein: 15,
@@ -524,8 +524,8 @@ const MENU_ITEMS: SeedMenuItem[] = [
         required: false,
         maxSelect: 2,
         options: [
-          { name: "Кольца халапеньо", priceDelta: 45, caloriesDelta: 10 },
-          { name: "Двойной сырный соус", priceDelta: 70, caloriesDelta: 130 },
+          { name: "Кольца халапеньо", priceDelta: 4000, caloriesDelta: 10 },
+          { name: "Двойной сырный соус", priceDelta: 6000, caloriesDelta: 130 },
         ],
       },
     ],
@@ -536,7 +536,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Крафтовая Кола «Дым и Пряности»",
     description:
       "Авторская пряная кола с нотами кардамона, копчёного тростникового сахара и веточкой обожжённого розмарина со льдом.",
-    price: 190,
+    price: 12000,
     weightGrams: 350,
     calories: 130,
     protein: 0,
@@ -567,7 +567,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
     name: "Соус «Золотая Горчица»",
     description:
       "Фирменный густой медово-горчичный соус с цельными зёрнами горчицы и свежемолотым чёрным перцем — идеально к картофелю и шаурме.",
-    price: 75,
+    price: 5000,
     weightGrams: 55,
     calories: 115,
     protein: 2,
@@ -587,35 +587,35 @@ const MENU_ITEMS: SeedMenuItem[] = [
 const PROMOS = [
   {
     code: "GRILL15",
-    description: "Скидка 15% на заказ от 800 ₽",
+    description: "Скидка 15% на заказ от 50 000 сум",
     discountType: DiscountType.PERCENT,
     value: 15,
-    minOrderAmount: 800,
+    minOrderAmount: 50000,
     freeDelivery: false,
     isActive: true,
   },
   {
     code: "EMBER200",
-    description: "Скидка 200 ₽ при заказе от 1000 ₽",
+    description: "Скидка 15 000 сум при заказе от 75 000 сум",
     discountType: DiscountType.FIXED,
-    value: 200,
-    minOrderAmount: 1000,
+    value: 15000,
+    minOrderAmount: 75000,
     freeDelivery: false,
     isActive: true,
   },
   {
     code: "FREESHIP",
-    description: "Бесплатная доставка от 500 ₽",
+    description: "Бесплатная доставка от 40 000 сум",
     discountType: DiscountType.FIXED,
     value: 0,
-    minOrderAmount: 500,
+    minOrderAmount: 40000,
     freeDelivery: true,
     isActive: true,
   },
 ];
 
 async function main() {
-  console.log("Seeding EMBER YARD database...");
+  console.log("Seeding EMBER YARD database (Tashkent UZS)...");
 
   // 1. Users
   const clientHash = await bcrypt.hash("Client123!", 10);
@@ -625,16 +625,17 @@ async function main() {
     where: { email: "client@emberyard.ru" },
     update: {
       name: "Алексей Волков",
-      phone: "+7 (999) 123-45-67",
+      phone: "+998 94 674-47-41",
       role: Role.CLIENT,
+      bonusPoints: 25000,
     },
     create: {
       email: "client@emberyard.ru",
       name: "Алексей Волков",
-      phone: "+7 (999) 123-45-67",
+      phone: "+998 94 674-47-41",
       passwordHash: clientHash,
       role: Role.CLIENT,
-      bonusPoints: 350,
+      bonusPoints: 25000,
     },
   });
 
@@ -642,13 +643,13 @@ async function main() {
     where: { email: "admin@emberyard.ru" },
     update: {
       name: "Шеф-Админ Эмбер",
-      phone: "+7 (999) 000-00-01",
+      phone: "+998 90 000-00-01",
       role: Role.ADMIN,
     },
     create: {
       email: "admin@emberyard.ru",
       name: "Шеф-Админ Эмбер",
-      phone: "+7 (999) 000-00-01",
+      phone: "+998 90 000-00-01",
       passwordHash: adminHash,
       role: Role.ADMIN,
       bonusPoints: 0,
@@ -729,7 +730,6 @@ async function main() {
       imageUrl: menuRecord.imageUrl,
     });
 
-    // Replace modifier groups cleanly so seed remains idempotent
     await prisma.modifierGroup.deleteMany({
       where: { menuItemId: menuRecord.id },
     });
@@ -795,15 +795,19 @@ async function main() {
     }
   }
 
-  // 7. Demo orders (idempotent by orderNumber)
+  // 7. Demo orders (keep synced with current UZS prices)
   const smashBurger = itemMap.get("burger-mustard-smash")!;
   const truffleFries = itemMap.get("fries-truffle-parmesan")!;
   const shawarmaEmber = itemMap.get("shawarma-ember")!;
   const smokeCola = itemMap.get("drink-cola-smoke")!;
   const hotdogChili = itemMap.get("hotdog-chili-cheese")!;
 
+  const sum101 = smashBurger.price + truffleFries.price;
   const existingDemo101 = await prisma.order.findUnique({ where: { orderNumber: "EY-DEMO-101" } });
-  if (!existingDemo101) {
+  if (existingDemo101 && existingDemo101.total !== sum101) {
+    await prisma.order.delete({ where: { id: existingDemo101.id } });
+  }
+  if (!existingDemo101 || existingDemo101.total !== sum101) {
     await prisma.order.create({
       data: {
         orderNumber: "EY-DEMO-101",
@@ -812,13 +816,13 @@ async function main() {
         fulfillment: FulfillmentType.PICKUP,
         status: OrderStatus.COMPLETED,
         customerName: clientUser.name,
-        customerPhone: clientUser.phone ?? "+7 (999) 123-45-67",
-        subtotal: smashBurger.price + truffleFries.price,
+        customerPhone: clientUser.phone ?? "+998 94 674-47-41",
+        subtotal: sum101,
         discountAmount: 0,
         deliveryFee: 0,
         bonusUsed: 0,
-        bonusEarned: 42,
-        total: smashBurger.price + truffleFries.price,
+        bonusEarned: Math.round(sum101 * 0.05),
+        total: sum101,
         userId: clientUser.id,
         items: {
           create: [
@@ -829,7 +833,7 @@ async function main() {
               unitPrice: smashBurger.price,
               quantity: 1,
               totalPrice: smashBurger.price,
-              modifiersJson: [{ id: "seed-1", name: "Двойной смэш (стандарт)", priceDelta: 0 }],
+              modifiersJson: [{ id: "seed-1", name: "Стандарт (двойной смэш)", priceDelta: 0 }],
             },
             {
               menuItemId: truffleFries.id,
@@ -846,8 +850,12 @@ async function main() {
     });
   }
 
+  const sum102 = shawarmaEmber.price + smokeCola.price;
   const existingDemo102 = await prisma.order.findUnique({ where: { orderNumber: "EY-DEMO-102" } });
-  if (!existingDemo102) {
+  if (existingDemo102 && existingDemo102.total !== sum102) {
+    await prisma.order.delete({ where: { id: existingDemo102.id } });
+  }
+  if (!existingDemo102 || existingDemo102.total !== sum102) {
     await prisma.order.create({
       data: {
         orderNumber: "EY-DEMO-102",
@@ -857,12 +865,12 @@ async function main() {
         status: OrderStatus.READY,
         customerName: "Гость #102",
         customerPhone: "Киоск #1",
-        subtotal: shawarmaEmber.price + smokeCola.price,
+        subtotal: sum102,
         discountAmount: 0,
         deliveryFee: 0,
         bonusUsed: 0,
         bonusEarned: 0,
-        total: shawarmaEmber.price + smokeCola.price,
+        total: sum102,
         items: {
           create: [
             {
@@ -889,8 +897,12 @@ async function main() {
     });
   }
 
+  const sum103 = hotdogChili.price * 2;
   const existingDemo103 = await prisma.order.findUnique({ where: { orderNumber: "EY-DEMO-103" } });
-  if (!existingDemo103) {
+  if (existingDemo103 && existingDemo103.total !== sum103) {
+    await prisma.order.delete({ where: { id: existingDemo103.id } });
+  }
+  if (!existingDemo103 || existingDemo103.total !== sum103) {
     await prisma.order.create({
       data: {
         orderNumber: "EY-DEMO-103",
@@ -899,13 +911,13 @@ async function main() {
         fulfillment: FulfillmentType.PICKUP,
         status: OrderStatus.PREPARING,
         customerName: clientUser.name,
-        customerPhone: clientUser.phone ?? "+7 (999) 123-45-67",
-        subtotal: hotdogChili.price * 2,
+        customerPhone: clientUser.phone ?? "+998 94 674-47-41",
+        subtotal: sum103,
         discountAmount: 0,
         deliveryFee: 0,
         bonusUsed: 0,
-        bonusEarned: 43,
-        total: hotdogChili.price * 2,
+        bonusEarned: Math.round(sum103 * 0.05),
+        total: sum103,
         userId: clientUser.id,
         items: {
           create: [
@@ -915,8 +927,8 @@ async function main() {
               imageSnapshot: hotdogChili.imageUrl,
               unitPrice: hotdogChili.price,
               quantity: 2,
-              totalPrice: hotdogChili.price * 2,
-              modifiersJson: [{ id: "seed-5", name: "Острый (с халапеньо)", priceDelta: 0 }],
+              totalPrice: sum103,
+              modifiersJson: [{ id: "seed-5", name: "Стандарт (острый)", priceDelta: 0 }],
             },
           ],
         },
@@ -924,7 +936,7 @@ async function main() {
     });
   }
 
-  console.log("Seed completed: 2 users, 6 categories, 14 menu items, 3 promos, 3 demo orders.");
+  console.log("Seed completed (Tashkent UZS): 2 users, 6 categories, 14 menu items, 3 promos, 3 demo orders.");
 }
 
 main()

@@ -263,7 +263,7 @@ export async function buildPersonalComboWithGemini(
     id: item.id,
     name: item.name,
     category: item.category.name,
-    priceRub: item.price,
+    priceUzs: item.price,
     calories: item.calories,
     protein: item.protein,
     fat: item.fat,
@@ -288,7 +288,7 @@ export async function buildPersonalComboWithGemini(
 - Настроение/формат: ${MOOD_LABELS[input.mood]}
 - Целевая калорийность комбо: около ${input.targetCalories} ккал
 - Приоритет КБЖУ: ${MACRO_LABELS[input.macroFocus]}
-- Бюджет до: ${input.budget} ₽ (учитывай, что на комбо из 2+ блюд действует скидка 10%)
+- Бюджет до: ${input.budget} сум (узбекских сумов; учитывай, что на комбо из 2+ блюд действует скидка 10%)
 - Исключённые аллергены (уже отфильтрованы): ${input.allergens.length ? input.allergens.join(", ") : "нет"}
 - Пожелание гостя: ${input.customPrompt?.trim() || "нет дополнительных пожеланий"}
 

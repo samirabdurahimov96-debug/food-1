@@ -85,7 +85,7 @@ export function AiBuilderWizard() {
   const [mood, setMood] = useState<Mood>("hearty");
   const [targetCalories, setTargetCalories] = useState(1000);
   const [macroFocus, setMacroFocus] = useState<MacroFocus>("balanced");
-  const [budget, setBudget] = useState(1200);
+  const [budget, setBudget] = useState(75000);
   const [allergens, setAllergens] = useState<string[]>([]);
   const [customPrompt, setCustomPrompt] = useState("");
   const [loading, setLoading] = useState(false);
@@ -287,9 +287,9 @@ export function AiBuilderWizard() {
                 </div>
                 <input
                   type="range"
-                  min={450}
-                  max={2500}
-                  step={50}
+                  min={30000}
+                  max={200000}
+                  step={5000}
                   value={budget}
                   onChange={(e) => setBudget(Number(e.target.value))}
                   data-testid="ai-budget-slider"

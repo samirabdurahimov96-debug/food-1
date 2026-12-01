@@ -43,7 +43,7 @@ export const createOrderSchema = z
     deliveryAddress: z.string().trim().max(240).optional().nullable(),
     comment: z.string().trim().max(400).optional().nullable(),
     promoCode: z.string().trim().max(40).optional().nullable(),
-    useBonusPoints: z.number().int().min(0).max(50000).default(0),
+    useBonusPoints: z.number().int().min(0).max(5_000_000).default(0),
     isAiComboDiscount: z.boolean().default(false),
     items: z.array(orderItemInputSchema).min(1, "Корзина не может быть пустой"),
   })
@@ -68,8 +68,8 @@ export const adminMenuCreateSchema = z.object({
   name: z.string().trim().min(2).max(120),
   slug: z.string().trim().min(2).max(120).optional(),
   description: z.string().trim().min(5).max(500),
-  price: z.number().int().min(10).max(50000),
-  oldPrice: z.number().int().min(10).max(50000).nullable().optional(),
+  price: z.number().int().min(1000).max(5_000_000),
+  oldPrice: z.number().int().min(1000).max(5_000_000).nullable().optional(),
   weightGrams: z.number().int().min(10).max(5000),
   calories: z.number().int().min(0).max(5000),
   protein: z.number().int().min(0).max(500),
@@ -87,8 +87,8 @@ export const adminMenuCreateSchema = z.object({
 export const adminMenuUpdateSchema = z.object({
   name: z.string().trim().min(2).max(120).optional(),
   description: z.string().trim().min(5).max(500).optional(),
-  price: z.number().int().min(10).max(50000).optional(),
-  oldPrice: z.number().int().min(10).max(50000).nullable().optional(),
+  price: z.number().int().min(1000).max(5_000_000).optional(),
+  oldPrice: z.number().int().min(1000).max(5_000_000).nullable().optional(),
   weightGrams: z.number().int().min(10).max(5000).optional(),
   calories: z.number().int().min(0).max(5000).optional(),
   badges: z.array(z.string()).optional(),
@@ -115,6 +115,6 @@ export const aiBuilderInputSchema = z.object({
   targetCalories: z.number().int().min(300).max(3000),
   macroFocus: z.enum(["balanced", "high_protein", "max_taste"]),
   allergens: z.array(z.string()).default([]),
-  budget: z.number().int().min(300).max(4000),
+  budget: z.number().int().min(25000).max(300000),
   customPrompt: z.string().trim().max(300).optional().default(""),
 });

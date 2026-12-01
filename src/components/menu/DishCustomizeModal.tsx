@@ -282,10 +282,10 @@ export function DishCustomizeModal({ item, onClose }: DishCustomizeModalProps) {
                         </span>
                         <span className="ml-2 shrink-0 font-bold text-[#FFB703]">
                           {opt.priceDelta > 0
-                            ? `+${opt.priceDelta} ₽`
+                            ? `+${formatRub(opt.priceDelta)}`
                             : opt.priceDelta < 0
-                            ? `${opt.priceDelta} ₽`
-                            : "0 ₽"}
+                            ? `${formatRub(opt.priceDelta)}`
+                            : "0 сум"}
                         </span>
                       </button>
                     );

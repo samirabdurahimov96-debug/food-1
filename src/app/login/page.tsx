@@ -155,7 +155,7 @@ function LoginFormContent() {
             href="/register"
             className="font-bold text-[#FFB703] hover:underline"
           >
-            Зарегистрироваться (+100 бонусов)
+            Зарегистрироваться (+10 000 бонусов)
           </Link>
         </p>
       </div>

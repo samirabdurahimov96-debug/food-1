@@ -58,7 +58,7 @@ export function AdminDashboard({
   // Create form
   const [name, setName] = useState("");
   const [description, setDescription] = useState("");
-  const [price, setPrice] = useState(490);
+  const [price, setPrice] = useState(28000);
   const [weightGrams, setWeightGrams] = useState(320);
   const [calories, setCalories] = useState(650);
   const [protein, setProtein] = useState(28);
@@ -311,7 +311,7 @@ export function AdminDashboard({
             </div>
             <div>
               <label className="mb-1 block text-xs font-bold text-[var(--text-muted)]">
-                Цена (₽)
+                Цена (сум)
               </label>
               <input
                 type="number"

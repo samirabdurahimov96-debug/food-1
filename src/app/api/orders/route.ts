@@ -5,6 +5,7 @@ import { createOrderSchema } from "@/lib/validation";
 import {
   calculateOrderTotals,
   calculatePromoDiscount,
+  formatRub,
 } from "@/lib/pricing";
 import { serializeOrder } from "@/lib/serializers";
 import { handleApiError } from "@/lib/api-utils";
@@ -139,7 +140,7 @@ export async function POST(request: Request) {
       if (!promoCalc.eligible) {
         return NextResponse.json(
           {
-            error: `Промокод ${promo.code} действует от ${promo.minOrderAmount} ₽`,
+            error: `Промокод ${promo.code} действует от ${formatRub(promo.minOrderAmount)}`,
           },
           { status: 400 }
         );

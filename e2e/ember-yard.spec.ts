@@ -23,14 +23,29 @@ test.describe("EMBER YARD End-to-End", () => {
     await page.getByTestId("hero-combo-add-btn").click();
     await expect(page.getByTestId("cart-items-count")).toContainText("1 поз.");
 
-    // Check all visible dish images loaded cleanly
-    const brokenImages = await page.evaluate(() => {
-      const imgs = Array.from(document.querySelectorAll("img"));
-      return imgs
-        .filter((img) => !img.complete || img.naturalWidth === 0)
-        .map((img) => img.getAttribute("src"));
-    });
-    expect(brokenImages).toEqual([]);
+    // Verify all dish & upsell images loaded cleanly
+    await expect
+      .poll(
+        async () =>
+          page.evaluate(() => {
+            const imgs = Array.from(document.querySelectorAll("img"));
+            return imgs
+              .filter((img) => !img.complete || img.naturalWidth === 0)
+              .map((img) => img.getAttribute("src"));
+          }),
+        { timeout: 10000 }
+      )
+      .toEqual([]);
+
+    // Poster Price Board mode toggle & dual-size card selector
+    await page.getByTestId("view-mode-board").click();
+    await expect(page.getByTestId("poster-price-board")).toBeVisible();
+    await page.getByTestId("view-mode-cards").click();
+
+    await page.getByTestId("size-pill-burger-mustard-smash-1").click();
+    await expect(
+      page.getByTestId("add-btn-burger-mustard-smash")
+    ).toContainText("32 000 сум");
 
     // Category & badge filtering
     await page.getByTestId("cat-filter-burgers").click();
@@ -60,6 +75,11 @@ test.describe("EMBER YARD End-to-End", () => {
     await expect(page.getByTestId("applied-promo-badge")).toContainText(
       "GRILL15"
     );
+    await expect(page.getByTestId("cart-total")).toContainText("сум");
+    const hasRubleSign = await page.evaluate(() =>
+      document.body.innerText.includes("₽")
+    );
+    expect(hasRubleSign).toBe(false);
 
     // Theme switching (system -> dark -> light -> dark)
     const hadDark = await page.evaluate(() =>

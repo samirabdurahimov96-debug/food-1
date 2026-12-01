@@ -318,7 +318,7 @@ export default function CheckoutPage() {
                   Списать бонусные баллы (доступно {user.bonusPoints} Б)
                 </p>
                 <p className="text-xs text-[var(--text-muted)]">
-                  Можно оплатить до 30% заказа ({maxBonusUsable} ₽)
+                  Можно оплатить до 30% заказа ({formatRub(maxBonusUsable)})
                 </p>
               </div>
               <input

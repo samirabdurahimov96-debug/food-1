@@ -53,7 +53,7 @@ function RegisterFormContent() {
             Регистрация в EMBER YARD
           </h1>
           <p className="mt-1 text-xs text-[var(--text-muted)]">
-            Дарим 100 приветственных бонусов и 5% кэшбэк с каждого заказа
+            Дарим 10 000 приветственных бонусов и 5% кэшбэк с каждого заказа
           </p>
         </div>
 

@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { validatePromoSchema } from "@/lib/validation";
-import { calculatePromoDiscount } from "@/lib/pricing";
+import { calculatePromoDiscount, formatRub } from "@/lib/pricing";
 import { handleApiError } from "@/lib/api-utils";
 
 export async function POST(request: Request) {
@@ -25,7 +25,7 @@ export async function POST(request: Request) {
     if (!result.eligible) {
       return NextResponse.json(
         {
-          error: `Промокод ${promo.code} действует при заказе от ${promo.minOrderAmount} ₽`,
+          error: `Промокод ${promo.code} действует при заказе от ${formatRub(promo.minOrderAmount)}`,
         },
         { status: 400 }
       );

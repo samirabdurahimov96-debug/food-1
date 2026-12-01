@@ -126,7 +126,12 @@ export function CartContent({
             <ShoppingBag className="h-4 w-4" />
           </span>
           <div>
-            <h2 className="font-display text-base font-extrabold">Корзина</h2>
+            <div className="flex items-center gap-2">
+              <h2 className="font-display text-base font-extrabold">Корзина</h2>
+              <span className="rounded-full bg-[#FFD000]/15 px-2 py-0.5 text-[10px] font-extrabold text-[#FFB703]">
+                ⚡ 25–35 мин
+              </span>
+            </div>
             <p
               key={pulseTick}
               className="animate-badge-pop text-xs text-[var(--text-muted)]"
@@ -281,6 +286,7 @@ export function CartContent({
                         src={u.imageUrl}
                         alt={u.name}
                         fill
+                        loading="eager"
                         sizes="36px"
                         className="object-cover"
                       />

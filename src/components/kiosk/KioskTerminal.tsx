@@ -13,6 +13,7 @@ import {
   ArrowRight,
   Loader2,
   Trash2,
+  Crown,
 } from "lucide-react";
 import type { CategoryDTO, MenuItemDTO, OrderDTO } from "@/types/domain";
 import { formatRub } from "@/lib/pricing";
@@ -164,23 +165,28 @@ export function KioskTerminal({
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
-      <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-[#FFB703]/40 bg-[#FFB703]/10 p-5">
+      <div className="poster-hero mb-6 flex flex-wrap items-center justify-between gap-4 p-5">
         <div className="flex items-center gap-3">
-          <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#FFB703] text-[#141414]">
-            <TabletSmartphone className="h-6 w-6" />
+          <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#FFD000] text-[#141414]">
+            <Crown className="h-6 w-6 fill-[#141414]" />
           </span>
           <div>
-            <h1 className="font-display text-xl font-extrabold sm:text-2xl">
-              Киоск самообслуживания EMBER YARD
+            <div className="flex items-center gap-2">
+              <span className="rounded-full bg-[#DC2626] px-2.5 py-0.5 text-[10px] font-extrabold uppercase text-white">
+                MENYU · KIOSK
+              </span>
+              <span className="inline-flex items-center gap-1 text-[11px] font-bold text-[#FFD000]">
+                <TabletSmartphone className="h-3.5 w-3.5" />
+                Самообслуживание
+              </span>
+            </div>
+            <h1 className="font-display mt-0.5 text-xl font-extrabold text-white sm:text-2xl">
+              Киоск EMBER YARD — цены в сумах
             </h1>
-            <p className="text-xs text-[var(--text-muted)]">
-              Крупные сенсорные карточки, быстрый апселл и мгновенный номер
-              очереди
-            </p>
           </div>
         </div>
 
-        <div className="flex items-center gap-2 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-card)] p-1.5">
+        <div className="flex items-center gap-2 rounded-2xl border border-white/15 bg-black/50 p-1.5">
           <button
             type="button"
             onClick={() => setFulfillment("DINE_IN")}

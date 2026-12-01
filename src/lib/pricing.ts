@@ -1,7 +1,7 @@
 import type { DiscountTypeKind, FulfillmentKind } from "@/types/domain";
 
-export const FREE_DELIVERY_THRESHOLD = 1500;
-export const STANDARD_DELIVERY_FEE = 199;
+export const FREE_DELIVERY_THRESHOLD = 100000;
+export const STANDARD_DELIVERY_FEE = 15000;
 export const BONUS_MAX_SHARE = 0.3;
 export const BONUS_CASHBACK_RATE = 0.05;
 
@@ -81,8 +81,10 @@ export function calculateOrderTotals(input: {
 }
 
 export function formatRub(amount: number): string {
-  return `${new Intl.NumberFormat("ru-RU").format(Math.round(amount))} ₽`;
+  return `${new Intl.NumberFormat("ru-RU").format(Math.round(amount))} сум`;
 }
+
+export const formatSum = formatRub;
 
 export function buildCartItemKey(
   menuItemId: string,

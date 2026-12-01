@@ -28,7 +28,7 @@ export async function POST(request: Request) {
         phone: parsed.phone || null,
         passwordHash,
         role: "CLIENT",
-        bonusPoints: 100,
+        bonusPoints: 10000,
       },
       select: {
         id: true,
