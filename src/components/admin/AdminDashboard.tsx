@@ -30,7 +30,8 @@ const DISH_IMAGES = [
   { label: "Хот-дог Берлин", value: "/images/dishes/hotdog-berlin-grill.jpg" },
   { label: "Хот-дог Чили", value: "/images/dishes/hotdog-chili-cheese.jpg" },
   { label: "Фри трюфель", value: "/images/dishes/fries-truffle-parmesan.jpg" },
-  { label: "Крафт кола", value: "/images/dishes/drink-cola-smoke.jpg" },
+  { label: "Coca-Cola 0.5 л", value: "/images/dishes/drink-cola-smoke.jpg" },
+  { label: "Coca-Cola 1 л", value: "/images/dishes/drink-cola-1l.jpg" },
 ];
 
 interface AdminStats {

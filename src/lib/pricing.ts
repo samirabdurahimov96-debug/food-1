@@ -86,6 +86,15 @@ export function formatRub(amount: number): string {
 
 export const formatSum = formatRub;
 
+export function formatWeightOrVolume(weightGrams: number, slug?: string): string {
+  if (slug?.startsWith("drink-")) {
+    return weightGrams >= 1000
+      ? `${weightGrams / 1000} л`
+      : `${weightGrams} мл`;
+  }
+  return `${weightGrams} г`;
+}
+
 export function buildCartItemKey(
   menuItemId: string,
   modifierIds: string[]

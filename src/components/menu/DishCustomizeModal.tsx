@@ -9,7 +9,7 @@ import {
   type MenuItemDTO,
   type SelectedModifierSnapshot,
 } from "@/types/domain";
-import { formatRub } from "@/lib/pricing";
+import { formatRub, formatWeightOrVolume } from "@/lib/pricing";
 import { useCart } from "@/components/providers/CartProvider";
 
 interface DishCustomizeModalProps {
@@ -168,7 +168,7 @@ export function DishCustomizeModal({ item, onClose }: DishCustomizeModalProps) {
                 })}
               </div>
               <span className="rounded-xl bg-black/70 px-3 py-1 text-xs font-semibold text-zinc-100">
-                {item.weightGrams} г · {unitCalories} ккал
+                {formatWeightOrVolume(item.weightGrams, item.slug)} · {unitCalories} ккал
               </span>
             </div>
           </div>

@@ -24,7 +24,7 @@ export type OrderWithItems = Order & {
   items: OrderItem[];
 };
 
-export const DISH_IMAGE_VERSION = "uzum-v2";
+export const DISH_IMAGE_VERSION = "uzum-v3";
 
 export function versionedImageUrl(url: string): string {
   if (url.startsWith("/images/dishes/") && !url.includes("?v=")) {

@@ -15,7 +15,7 @@ import {
   type MenuItemDTO,
   type SelectedModifierSnapshot,
 } from "@/types/domain";
-import { formatRub } from "@/lib/pricing";
+import { formatRub, formatWeightOrVolume } from "@/lib/pricing";
 import {
   getDefaultModifiersForMenuItem,
   useCart,
@@ -164,7 +164,7 @@ export function DishCard({
         <div className="absolute bottom-2.5 left-3 right-3 flex items-center justify-between gap-2 text-[11px] font-bold text-zinc-100">
           <div className="flex items-center gap-1.5">
             <span className="rounded-lg bg-black/70 px-2 py-0.5 backdrop-blur-sm">
-              {item.weightGrams} г
+              {formatWeightOrVolume(item.weightGrams, item.slug)}
             </span>
             <span className="rounded-lg bg-black/70 px-2 py-0.5 backdrop-blur-sm">
               {item.calories} ккал

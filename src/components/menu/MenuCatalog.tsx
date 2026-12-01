@@ -15,7 +15,7 @@ import {
   Plus,
 } from "lucide-react";
 import type { CategoryDTO, MenuItemDTO } from "@/types/domain";
-import { formatRub } from "@/lib/pricing";
+import { formatRub, formatWeightOrVolume } from "@/lib/pricing";
 import { DishCard } from "@/components/menu/DishCard";
 import {
   getDefaultModifiersForMenuItem,
@@ -312,7 +312,7 @@ export function MenuCatalog({
                         {item.name}
                       </p>
                       <p className="text-[11px] text-zinc-400">
-                        {item.category.name} · {item.weightGrams} г
+                        {item.category.name} · {formatWeightOrVolume(item.weightGrams, item.slug)}
                       </p>
                     </div>
                   </div>

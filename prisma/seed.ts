@@ -533,17 +533,17 @@ const MENU_ITEMS: SeedMenuItem[] = [
   {
     slug: "drink-cola-smoke",
     categorySlug: "sauces-drinks",
-    name: "Крафтовая Кола «Дым и Пряности»",
+    name: "Coca-Cola 0.5 л",
     description:
-      "Авторская пряная кола с нотами кардамона, копчёного тростникового сахара и веточкой обожжённого розмарина со льдом.",
-    price: 12000,
-    weightGrams: 350,
-    calories: 130,
+      "Классическая охлаждённая Coca-Cola в бутылке 0.5 л — идеальный напиток к бургеру, шаурме или хот-догу.",
+    price: 8000,
+    weightGrams: 500,
+    calories: 210,
     protein: 0,
     fat: 0,
-    carbs: 32,
+    carbs: 53,
     imageUrl: "/images/dishes/drink-cola-smoke.jpg",
-    badges: ["NEW", "VEGAN"],
+    badges: ["HIT", "VEGAN"],
     allergens: [],
     isAvailable: true,
     isCombo: false,
@@ -551,12 +551,43 @@ const MENU_ITEMS: SeedMenuItem[] = [
     sortOrder: 13,
     modifierGroups: [
       {
-        name: "Подача льда",
+        name: "Подача",
         type: ModifierType.SINGLE,
         required: true,
         options: [
-          { name: "Со льдом и розмарином", priceDelta: 0, caloriesDelta: 0, isDefault: true },
-          { name: "Без льда", priceDelta: 0, caloriesDelta: 0 },
+          { name: "Охлаждённая (0.5 л)", priceDelta: 0, caloriesDelta: 0, isDefault: true },
+          { name: "Со стаканом и льдом", priceDelta: 0, caloriesDelta: 0 },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "drink-cola-1l",
+    categorySlug: "sauces-drinks",
+    name: "Coca-Cola 1 л",
+    description:
+      "Большая бутылка классической охлаждённой Coca-Cola объёмом 1 литр — выгодно для сытного комбо и компании.",
+    price: 14000,
+    weightGrams: 1000,
+    calories: 420,
+    protein: 0,
+    fat: 0,
+    carbs: 106,
+    imageUrl: "/images/dishes/drink-cola-1l.jpg",
+    badges: ["HIT", "VEGAN"],
+    allergens: [],
+    isAvailable: true,
+    isCombo: false,
+    isUpsell: true,
+    sortOrder: 14,
+    modifierGroups: [
+      {
+        name: "Подача",
+        type: ModifierType.SINGLE,
+        required: true,
+        options: [
+          { name: "Охлаждённая (1 л)", priceDelta: 0, caloriesDelta: 0, isDefault: true },
+          { name: "С 2 стаканами и льдом", priceDelta: 0, caloriesDelta: 0 },
         ],
       },
     ],
@@ -579,7 +610,7 @@ const MENU_ITEMS: SeedMenuItem[] = [
     isAvailable: true,
     isCombo: false,
     isUpsell: true,
-    sortOrder: 14,
+    sortOrder: 15,
     modifierGroups: [],
   },
 ];
@@ -889,7 +920,7 @@ async function main() {
               unitPrice: smokeCola.price,
               quantity: 1,
               totalPrice: smokeCola.price,
-              modifiersJson: [{ id: "seed-4", name: "Со льдом и розмарином", priceDelta: 0 }],
+              modifiersJson: [{ id: "seed-4", name: "Охлаждённая (0.5 л)", priceDelta: 0 }],
             },
           ],
         },
@@ -936,7 +967,7 @@ async function main() {
     });
   }
 
-  console.log("Seed completed (Tashkent UZS): 2 users, 6 categories, 14 menu items, 3 promos, 3 demo orders.");
+  console.log("Seed completed (Tashkent UZS): 2 users, 6 categories, 15 menu items, 3 promos, 3 demo orders.");
 }
 
 main()
