@@ -57,6 +57,7 @@ export function MobileCartBar({ upsellItems }: { upsellItems: MenuItemDTO[] }) {
             </button>
             <CartContent
               upsellItems={upsellItems}
+              hasCloseButton
               onCheckoutClick={() => setOpen(false)}
             />
           </div>

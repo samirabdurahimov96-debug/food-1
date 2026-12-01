@@ -27,9 +27,11 @@ import type { AppliedPromo, MenuItemDTO } from "@/types/domain";
 export function CartContent({
   upsellItems,
   onCheckoutClick,
+  hasCloseButton = false,
 }: {
   upsellItems: MenuItemDTO[];
   onCheckoutClick?: () => void;
+  hasCloseButton?: boolean;
 }) {
   const {
     items,
@@ -113,8 +115,12 @@ export function CartContent({
   };
 
   return (
-    <div className="flex h-full flex-col gap-4">
-      <div className="flex items-center justify-between">
+    <div className="flex h-full flex-col gap-3">
+      <div
+        className={`flex items-center justify-between ${
+          hasCloseButton ? "pr-10" : ""
+        }`}
+      >
         <div className="flex items-center gap-2">
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FFB703]/15 text-[#FFB703]">
             <ShoppingBag className="h-4 w-4" />
@@ -192,7 +198,7 @@ export function CartContent({
         </div>
       ) : (
         <>
-          <div className="max-h-[280px] space-y-2.5 overflow-y-auto pr-1">
+          <div className="max-h-[190px] space-y-2 overflow-y-auto pr-1">
             {items.map((item) => (
               <div
                 key={item.key}

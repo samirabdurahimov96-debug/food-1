@@ -58,10 +58,10 @@
 - [x] 8.5. Коммит Шага 8 (`feat(admin-profile): implement auth pages, client profile with bonuses/favorites, Admin panel, and KDS`).
 
 ## Шаг 9. Линтеры, сборка и сквозное Playwright E2E-тестирование
-- [ ] 9.1. Пройти `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd run build` без единой ошибки.
-- [ ] 9.2. Настроить `playwright.config.ts` и написать комплексный E2E-набор `e2e/ember-yard.spec.ts` (витрина, корзина, промокод, AI-конструктор с реальным Gemini 3.1 Flash-Lite, киоск, чекаут, очередь, профиль, админ-стоп-лист, KDS, мобильный viewport, проверка картинок и отсутствия ошибок консоли).
-- [ ] 9.3. Установить браузер Chromium и добиться 100% прохождения `npm.cmd run test:e2e`.
-- [ ] 9.4. Коммит Шага 9 (`test(e2e): add comprehensive Playwright E2E suite and verify lint, typecheck, and production build`).
+- [x] 9.1. Пройти `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd run build` без единой ошибки.
+- [x] 9.2. Настроить `playwright.config.ts` и написать комплексный E2E-набор `e2e/ember-yard.spec.ts` (витрина, корзина, промокод, AI-конструктор с реальным Gemini 3.1 Flash-Lite, киоск, чекаут, очередь, профиль, админ-стоп-лист, KDS, мобильный viewport, проверка картинок и отсутствия ошибок консоли).
+- [x] 9.3. Установить браузер Chromium и добиться 100% прохождения `npm.cmd run test:e2e`.
+- [x] 9.4. Коммит Шага 9 (`test(e2e): add comprehensive Playwright E2E suite and verify lint, typecheck, and production build`).
 
 ## Шаг 10. Публикация в GitHub (GitHub CLI) и деплой на Vercel (Vercel CLI)
 - [ ] 10.1. Проверить наличие и авторизацию `gh` и `vercel`, а также наличие облачной PostgreSQL БД для Vercel.

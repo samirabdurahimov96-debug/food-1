@@ -53,7 +53,7 @@ export function Navbar() {
 
   return (
     <header
-      className="sticky top-0 z-40 border-b backdrop-blur-xl transition-colors"
+      className="sticky top-0 z-40 border-b backdrop-blur-xl"
       style={{
         backgroundColor: "var(--bg-header)",
         borderColor: "var(--border-subtle)",

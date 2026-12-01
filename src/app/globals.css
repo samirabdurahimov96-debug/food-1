@@ -41,7 +41,6 @@
     color: var(--text-primary);
     font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
     overflow-x: hidden;
-    transition: background-color 220ms ease, color 220ms ease;
   }
 
   h1,
@@ -55,12 +54,14 @@
 
 .surface-card {
   background-color: var(--bg-card);
+  color: var(--text-primary);
   border: 1px solid var(--border-subtle);
   border-radius: 20px;
 }
 
 .surface-elevated {
   background-color: var(--bg-elevated);
+  color: var(--text-primary);
   border: 1px solid var(--border-subtle);
   border-radius: 16px;
 }
