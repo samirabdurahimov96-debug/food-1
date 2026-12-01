@@ -65,5 +65,5 @@
 
 ## Шаг 10. Публикация в GitHub (GitHub CLI) и деплой на Vercel (Vercel CLI)
 - [x] 10.1. Проверить наличие и авторизацию `gh` и `vercel`, а также подготовить облачную PostgreSQL БД (Neon Postgres) для Vercel.
-- [ ] 10.2. Создать репозиторий на GitHub через `gh` CLI и запушить код (ожидает установки и авторизации `gh`).
+- [x] 10.2. Создать/подключить репозиторий на GitHub через `gh` CLI и запушить код (`https://github.com/samirabdurahimov96-debug/food-1`).
 - [x] 10.3. Настроить переменные окружения и выполнить production-деплой через `vercel` CLI (`https://ember-yard-tau.vercel.app`).
